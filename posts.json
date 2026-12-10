@@ -323,12 +323,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_54.webp",
     "prompt": "Ultra-realistic 8K portrait of a handsome young man which is in reference image with styled black hair, sitting cross-legged on a garden chair, looking at camera. Wearing a navy sweater, white shirt, beige patterned scarf, grey trousers and white sneakers. Both feet fully visible. Round marble table with one coffee cup, lush green garden, modern building, soft daylight, premium DSLR photography, 1:1 square."
   },
-  {
-    "id": 55,
-    "title": "Urban Street Style Fashion Portrait",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_55.webp",
-    "prompt": "Keep the face exactly as in the uploaded photo. A young woman stands in a city park or green walkway with trees, shrubs, railings and a light-grey path behind her, bright and clean, with the background clear but not distracting. Head turned slightly to the right, eyes looking to the front-right and not directly at the camera, a slight smile, natural, gentle and confident, like a relaxed candid street-style moment. Hair: black or adapted to the character, short, between chin and shoulder length, side-parted or naturally parted, ends curving slightly inward, clean and neat with a Korean-style short-hair texture. Lighting: natural, even, soft daylight with no harsh shadows; soft light on the face, neck and arms, with highlights on the forehead, nose bridge, cheeks and chin. The black outfit contrasts clearly with the bright greenery so the subject stands out. Ultra-realistic, natural skin texture, no watermark."
-  },
+ 
   {
     "id": 56,
     "title": "Winter Bonfire Night Portrait",
@@ -443,18 +438,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_74.webp",
     "prompt": "Keep the face exactly as in the uploaded photo. Create a candid street-style portrait of a person standing on a city sidewalk. Adapt the outfit naturally to the person's gender while keeping the same style and colours. The person has thick curly dark hair and wears black rectangular sunglasses, a red, black and mustard plaid flannel shirt with the top buttons open and sleeves rolled, a black leather crossbody bag strap across the chest, white wired earphones, a chunky silver chain bracelet and a black leather-strap watch (for a woman, the same shirt in a relaxed feminine fit with the same accessories). Pose: one hand raised to the chin in a thoughtful gesture, the other hand in the trouser pocket, looking slightly off camera. Lighting: soft overcast daylight with warm, muted tones. Mood: relaxed, confident, everyday cool. no text, no watermark, no logos, no extra people, no distorted hands or faces."
   },
-  {
-    "id": 75,
-    "title": "Seaside Terrace Beach Portrait",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_75.webp",
-    "prompt": "Keep the face exactly as in the uploaded photo. Outfit and pose: black woven-stripe triangle bikini with a short thick-knit black cardigan worn open at the front, small round gold pendant. Background and light: glass railing with a wooden tabletop behind the hips, a blue sea in the distance, a sandy beach below with rows of white umbrellas and lounge chairs, a building with an arched middle section far on the left, and a wide blue sky above. Sunlight lights the edge of the hair and shoulders and softly lights the front of the face; avoid strong blue reflections from the sea on the skin. Camera: slightly frontal, near eye level, vertical 3:4, wide blue sky above the head, framed from head to mid-thigh, subject centered, focus on the face and knitwear, distant background slightly blurred. Ultra-realistic, natural skin texture, no watermark."
-  },
-  {
-    "id": 76,
-    "title": "Become a Classic Guy",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_76.webp",
-    "prompt": "A vertical graphic fashion portrait of a young adult South Asian man positioned slightly left of center, shown from the hips upward against a clean background split vertically between warm taupe on the left and vivid orange on the right. He has a medium build, tousled curly black hair, a short beard and mustache, and a contemplative downward gaze. Wearing a loose black long-sleeved shirt, a fine pendant necklace, and a wristwatch, he stands with his shoulders relaxed and body angled slightly toward the viewer; one hand is raised near his mouth holding a slender cigarette, while the other rests near his hip. Dramatic directional studio lighting creates subtle highlights along his face and sleeves and deep shadows in the dark clothing. Large uppercase lettering reading \"RASHID\" sits near the top, spanning the color divide, with a smaller designer credit beneath. Ultra-realistic, natural skin texture, no watermark."
-  },
+ 
   {
     "id": 77,
     "title": "Winter Bonfire Couple Portrait",
@@ -527,12 +511,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_88.webp",
     "prompt": "Ultra-realistic 4K DSLR full-body couple portrait, young Indian man wearing a stylish teal-green shirt, black trousers and smartwatch, sitting behind a beautiful Indian woman wearing an elegant turquoise embroidered lehenga with matching jewellery. Romantic couple pose, attractive expressions, beautiful blue cinematic studio background, natural skin texture, sharp focus, premium photography, vertical 9:16, 100% original face identity preserved."
   },
-  {
-    "id": 89,
-    "title": "Summer Vacation Portrait",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_89.webp",
-    "prompt": "Keep the face exactly as in the uploaded photo. Make the Image Image generation prompt: Subject: Description: Young woman with a strong resemblance to Sabrina Carpenter. Face: Enigmatic expression with a subtle gaze, sun-kissed dewy skin texture, visible fine pores, and a light flush on the cheeks. Background: Stacked plastic crates filled with produce including ripe red tomatoes, bunches of yellow bananas, and various shadowed market goods. Pose: Posture: Seated on the ground, leaning slightly forward with a playful and relaxed demeanor. Angle: Eye-level shot with a slight tilt. Lighting and mood: Lighting: Bright, direct natural sunlight creating high-contrast shadows and vivid highlights. Mood: Vibrant, sun-drenched, and candidly cinematic. Colors: A primary palette of saturated watermelon red, cobalt blue, and sun-ripened orange, grounded by earthy grey gravel. Ultra-realistic, natural skin texture, no watermark."
-  },
+  
   {
     "id": 90,
     "title": "Midnight Elegance - Cinematic Black & White Portrait",
@@ -587,12 +566,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_98.webp",
     "prompt": "Keep the face exactly as in the uploaded photo. Outfit: Oversized deep burgundy-maroon collared shirt with a half-button placket, rolled-up sleeves and black trousers. Appearance: Thick, voluminous, naturally wavy black hair falling across the forehead, with a calm and mysterious facial expression. Pose: Standing in front of a mirror, holding a triple-camera smartphone with a black case in one hand while gently touching the shirt collar with the other. Head slightly tilted, looking towards the phone. Background: Minimalist modern interior featuring a textured dark-grey wall, plain grey door, metallic hinges and a silver door handle. Lighting: Warm indoor lighting, natural facial highlights, realistic shadows and a subtle moody atmosphere. Photography: Vertical 9:16 composition, waist-up mirror selfie, cinematic colour grading, realistic skin texture, detailed hair strands, natural clothing folds and 8K UHD quality. Ultra-realistic, natural skin texture, no watermark."
   },
-  {
-    "id": 99,
-    "title": "Cafe Couple Selfie Collage",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_99.webp",
-    "prompt": "Keep the face exactly as in the uploaded photo. Layout & Poses: Top-left panel: A close-up shot where the man is resting his chin on his hand with a wide, happy toothy smile, wearing a light blue patterned casual shirt, while the woman rests her chin on her arm in the foreground, smiling warmly at the camera. Both are leaning in close with gentle, sweet smiles, the woman wearing a dark sleeveless top. Bottom-right panel: A close-up where the man rests his head near the woman's head with a warm smile, his arms folded on the table, while the woman rests her chin on her hand in front, smiling playfully. Lighting & Color Grading: Warm, cozy indoor cafe lighting with soft shadows, rich terracotta-orange background wall, natural skin tones, slight film grain, and a nostalgic, candid smartphone selfie aesthetic. Ultra-realistic, natural skin texture, no watermark."
-  },
+ 
   {
     "id": 100,
     "title": "Full-Body Square Portrait with Beard",
@@ -623,12 +597,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_104.webp",
     "prompt": "Keep the face exactly as in the uploaded photo. Create a beautiful romantic couple memories poster in a vertical 9:16 composition. Create 8 different romantic couple photographs arranged in a clean rectangular collage layout. The boy lovingly kissing the girl's forehead while she closes her eyes and smiles. A playful couple selfie where the girl makes a cute pout expression. Both wearing stylish sunglasses, taking a fashionable couple selfie. A natural romantic pose with the boy gently leaning toward the girl. The man stands very close beside her, gently leaning his head toward hers. Create a beautiful clean white sticker-style outline around the main colorful couple. The foreground couple must remain in natural full color. One large colorful couple cutout in the lower center. Clean white outline around the foreground couple. Ultra-realistic, natural skin texture, no watermark."
   },
-  {
-    "id": 105,
-    "title": "Gym Mirror Selfie - Fitness Girl Aesthetic",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_105.webp",
-    "prompt": "Subject: A young Indian woman with long dark wavy hair, a small bindi on the forehead, soft brown eyes, natural pink lips, hair tied in a high ponytail, confident expression. Clothing: A light beige ribbed sports crop top with thin straps, black athletic shorts with white side stripes and a drawstring, a delicate gold necklace, a black beaded bracelet on the left wrist. Pose: Taking a mirror selfie in a gym locker room, right arm raised with her hand in her hair, left hand holding a smartphone, standing tall with a confident posture. Environment: A modern gym locker room with grey lockers, soft even indoor lighting, clean minimal background. Photography: Photorealistic mirror selfie shot on a 50mm lens, soft indoor light, sharp focus on the face, natural skin texture, high detail. Visual style: Clean fitness aesthetic, soft natural tones, premium gym lifestyle photography. Ultra-realistic, natural skin texture, no watermark."
-  },
+ 
   {
     "id": 106,
     "title": "Neon Editorial Portrait with Glasses",
@@ -671,12 +640,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_112.webp",
     "prompt": "A candid, vintage-style medium close-up portrait of a handsome young South Asian man in his early 20s seated outdoors, leaning casually against a rough, textured off-white stone pillar. His thick, voluminous, messy curly black hair falls softly over his forehead. He is wearing a cozy, deep maroon ribbed knit long-sleeve polo sweater with an open collar and top buttons undone, resting his right arm casually over his raised knee with his hand draped relaxedly in the foreground. Natural, warm directional sunlight illuminates the right side of his face, hand, and the textured pillar behind him, creating a sharp shadow line across the wall and deep, moody darkness on the left side of the frame. Ultra-realistic, natural skin texture, no watermark."
   },
-  {
-    "id": 113,
-    "title": "Beach Aesthetic Portrait",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_113.webp",
-    "prompt": "Vertical seaside beach travel portrait, bright sunny clear blue sky, vast blue sea, wooden boardwalk on sandy beach, young East Asian woman, fluffy long black curly hair blown by wind, delicate makeup, dark brown bikini top, matching high slit wrap beach skirt with yellow decoration on waist, hands on hips, graceful body curve, natural and realistic body proportion without distortion, bright midday sunlight, transparent sea horizon, large blank space on upper frame, mobile phone snapshot texture, summer beach vacation atmosphere, film color, hyperrealistic photograph, ultra detailed, 8K --ar 9:13 --v 6.0 --style raw --s 220"
-  },
+ 
   {
     "id": 114,
     "title": "Serene Blue - Timeless Saree Elegance",
@@ -701,12 +665,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_117.webp",
     "prompt": "young king male with black hair, sharp jawline, visible pores, glowing fair skin, and black-tinted sunglasses. Multi-photo collage composition with one large colorful portrait in the. wearing a premium white linen shirt, smiling confidently, looking sideways, surrounded by four monochrome background portraits arranged in tall vertical panels with different pose expressions KING name Rahul, aspect ratio 9:16"
   },
-  {
-    "id": 118,
-    "title": "Swimming Pool Portrait",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_118.webp",
-    "prompt": "Keep the face exactly as in the uploaded photo. Subject: Type: Real adult human woman. Pose: Position: Half-submerged in swimming pool. Expression: Gaze: Direct, intense eye contact with camera. Outfit: Bikini top: Style: Triangle. Color: Black. Bikini bottom: Color: Black. Details: Visible water droplets, realistic sunlight reflections, natural texture. Brows: Dark brown, full, natural hair strokes. Mascara: Light black only. Lips: Nude-rose, hydrated sheen, no gloss, no overlining. Hair: Color: Dark brown. Accessories: Earrings: Small gold hoop earrings. Environment: Location: Outdoor swimming pool. Water: Clear blue-green water with natural ripples and refraction. Pool edge: Textured beige stone. Lighting: Type: Natural direct sunlight. Artificial lighting: None. Camera: Style: High-end editorial swimwear photography. Angle: Slight top-down. Color grading: True-to-life, documentary realism. Ultra-realistic, natural skin texture, no watermark."
-  },
+ 
   {
     "id": 119,
     "title": "Salaar Style Movie Poster",
@@ -737,12 +696,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_123.webp",
     "prompt": "Keep the face exactly as in the uploaded photo. Outfit: Oversized white button-down shirt with full sleeves, loose-fit washed denim jeans, black-and-white sneakers and rectangular sunglasses. Appearance: Stylish voluminous dark hair, neatly trimmed beard and a serious, confident expression. Pose: Sitting casually on the bonnet of a black Mahindra Scorpio, arms folded across the chest, one knee raised and the other leg extended diagonally downwards, looking directly towards the camera. Vehicles: Glossy black Mahindra Scorpio with its distinctive front grille, alongside a black Mahindra Thar. Background: Dense dark trees, overhanging branches, natural foliage and a quiet outdoor parking area. Lighting: Dramatic monochrome lighting, deep black shadows, realistic vehicle reflections and high-contrast highlights. Remove all Instagram interface elements, emojis, usernames, captions and icons. Ultra-realistic, natural skin texture, no watermark."
   },
-  {
-    "id": 124,
-    "title": "Life Is Beautiful With You",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_124.webp",
-    "prompt": "Keep the face exactly as in the uploaded photo. A candid full-body smartphone photo at an Indian wedding tent at night. On the right, the exact man from the reference image stands with his right hand in his pocket and left hand holding a black smartphone at his hip, looking straight at the camera. He wears a black leather jacket over an open blue-and-white plaid shirt, black slim-fit jeans, and black sneakers. Beside him on the left stands a young Indian woman with long wavy dark hair, holding a black phone in her right hand, wearing a bright pink embroidered Anarkali suit with a blue-and-gold border. They stand on a red-and-gold floral carpet inside a decorated pink-and-white wedding marquee with bright overhead fluorescent lighting, artificial flowers, and a blue-and-red draped table behind them. Realistic raw phone camera look, vibrant warm-pink ambient lighting, natural shadows, authentic colors. Ultra-realistic, natural skin texture, no watermark."
-  },
+ 
   {
     "id": 125,
     "title": "Midnight Glow - Korean Boy Cinematic Portrait",
@@ -809,12 +763,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_135.webp",
     "prompt": "Keep the face exactly as in the uploaded photo. Outfit: Premium black double-breasted suit with metallic buttons, crisp white formal shirt, dark navy-blue paisley tie and brown-tinted rectangular rimless sunglasses. Appearance: Thick, textured black hair with naturally messy fringes, sharply groomed beard, defined moustache and a serious, confident expression. Pose: Standing confidently in front of a mirror, holding the smartphone at face level with one hand and looking towards the phone screen. Background: Luxurious modern interior featuring dark brown marble walls with white veins, vertical wooden panels and warm golden LED strip lighting. Lighting: Warm cinematic indoor lighting, dramatic shadows, soft facial highlights and sophisticated luxury tones. Remove all Instagram interface elements, usernames, emojis and icons. Ultra-realistic, natural skin texture, no watermark."
   },
-  {
-    "id": 136,
-    "title": "Romantic Couple in Bedroom",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_136.webp",
-    "prompt": "Ultra-realistic candid selfie of a young couple lying in bed at night, shot from above with the woman's outstretched arm holding the phone (slight wide-angle phone-camera distortion). The woman on the left has long, voluminous dark brown wavy hair, striking amber-golden eyes, fair skin with a natural flushed glow, dark brows, full lips with a muted rose-brown tint, and a black tank top. She looks straight into the camera with a calm, intense, slightly sultry expression. The young man on the right is shirtless, with messy dark tousled hair and light freckles across his cheeks and nose. Rumpled white and grey bedsheets in the background. Dim, moody low-light bedroom, soft warm light on the faces, deep shadows, subtle film grain, visible skin texture and pores, intimate and cinematic mood, shot on iPhone, 4:5 vertical, high detail, photorealistic. Ultra-realistic, natural skin texture, no watermark."
-  },
+  
   {
     "id": 137,
     "title": "Matching Souls - Cute Couple Hoodie Collage",
@@ -863,12 +812,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_144.webp",
     "prompt": "Keep the face exactly as in the uploaded photo. Outfit: Black zip-up hoodie layered over a plain white crew-neck T-shirt, black cargo trousers, black-and-white Nike sneakers and a premium silver metallic wristwatch. Appearance: Thick, voluminous, stylish black hair with a neatly trimmed beard and a calm, confident expression. Pose: Sitting casually on a large natural grey rock, one knee raised with the forearm resting on it, the other leg extended downwards and the head turned sideways, looking into the distance. Background: Beautiful green forest-covered mountains, distant blue mountain ranges, lush vegetation, bright blue sky and soft white clouds. Lighting: Soft natural daylight, realistic facial highlights, gentle shadows and refreshing atmospheric tones. Ultra-realistic, natural skin texture, no watermark."
   },
-  {
-    "id": 145,
-    "title": "J Anime Girl Portrait",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_145.webp",
-    "prompt": "A natural 35mm photograph of a pretty young Japanese woman in her early 20s standing in a traditional Japanese tatami room in front of an open shoji sliding door. She has medium-length light brown hair with soft bangs across her forehead, the back loosely gathered into a small short ponytail. She wears only dark charcoal string bikini bottoms with small ties at each hip. Her posture has a slight S-curve - one hip shifted to the side, emphasizing the waist-to-hip ratio. Behind her, the shoji screens are slid open to reveal a bright summer scene - lush green maple tree foliage, a dark wooden railing of an engawa veranda, soft hazy daylight flooding in and backlighting her figure. The room has warm wooden frames and traditional Japanese architecture. Ultra-realistic, natural skin texture, no watermark."
-  },
+ 
   {
     "id": 146,
     "title": "Gold Gown Garden Portrait",
@@ -917,12 +861,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_153.webp",
     "prompt": "Keep the face exactly as in the uploaded photo. Appearance: Long, naturally flowing dark brown hair, subtle natural makeup, glossy pink lips, softly illuminated cheeks and a gentle, graceful smile. Pose: Sitting elegantly at a candlelit dinner table, resting the chin against one hand while the other arm rests naturally on the table, looking sideways away from the camera. Foreground: Glowing candle inside a ribbed glass holder, red roses in a small golden vase, scattered red rose petals, elegant dinner plates and a textured tablecloth. Background: Dark outdoor nighttime setting with softly blurred golden fairy lights and subtle distant bokeh. Lighting: Warm amber candlelight, glowing facial highlights, deep cinematic shadows and an intimate romantic atmosphere. Ultra-realistic, natural skin texture, no watermark."
   },
-  {
-    "id": 154,
-    "title": "Rocky Ground Confident Portrait",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_154.webp",
-    "prompt": "A full-length vertical portrait of a middle-aged Indian man standing confidently on reddish rocky ground, facing slightly toward the camera with a warm, subtle smile. He has thick, swept-back black hair and a neatly groomed mustache. He wears a light pastel-pink knee-length kurta with an open collar and sleeves rolled to the elbows, paired with a traditional white dhoti featuring narrow gold lines and a deep maroon-and-gold border, and dark leather sandals. His arms rest naturally at his sides, with one foot slightly forward. Behind him, an ethereal, softly blurred backdrop of bright white clouds, pale blue sky, and tall cascading waterfalls creates a dreamlike atmosphere. Bright, even daylight, gentle shadows, realistic fabric texture, polished cinematic portrait photography, centered composition, full body visible, no text. Ultra-realistic, natural skin texture, no watermark."
-  },
+ 
   {
     "id": 155,
     "title": "Name Typography Portrait",
@@ -1643,12 +1582,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_274.webp",
     "prompt": "Keep the face exactly as in the uploaded photo. Clothing: A black ribbed-knit long-sleeve cold-shoulder sweater exposing both shoulders, a thin gold chain necklace, and high-waisted light-wash blue jeans with a silver button and faint horizontal faded lines across the upper thigh. Pose: Torso angled slightly to the left, arms extended downward with hands overlapping at the wrists in front of her thighs, holding a pale lavender smartphone with dual diagonal camera lenses, both hands and fingers decorated with dark maroon henna leaf patterns and silver rings. Environment: A pitch-black night background with large, soft, out-of-focus warm-white bokeh circles along the top edge, middle-left, and middle-right, and faintly visible blurred vertical railing posts at the lower-left edge. Visual style: Cinematic night portrait, dreamy bokeh glow, strong contrast against the dark backdrop, photorealistic. Ultra-realistic, natural skin texture, no watermark."
   },
-  {
-    "id": 275,
-    "title": "Very Beautiful Girl - White Kurta Triptych, Jhumka & Bangles",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_275.webp",
-    "prompt": "Keep the face exactly as in the uploaded photo. Clothing: A white embroidered kurta with delicate floral patterns and gold embroidery at the neckline, traditional gold jhumka earrings and colorful bangles. Pose: A three-panel vertical collage in one image, stacked vertically. Top panel: a close-up of her hand gently tucking a strand of hair behind her ear, showing gold jhumka earrings and colorful bangles. Middle panel: an extreme close-up of her expressive dark eyes with long lashes and soft natural makeup. Bottom panel: a close-up of her lips with soft pink lipstick and the elegant neckline of her white kurta with gold embroidery. Environment: Soft natural daylight, warm tones, softly blurred outdoor greenery in the background. Visual style: Elegant, soft and warm editorial portrait collage, photorealistic. Ultra-realistic, natural skin texture, no watermark."
-  },
+ 
   {
     "id": 276,
     "title": "Blooming Beauty",
@@ -1979,12 +1913,7 @@
     "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_330.webp",
     "prompt": "Create a square, tightly framed beauty selfie portrait of a young woman with long, loose dark brown hair. Her face fills most of the image; her chin rests on one hand, with relaxed fingers visible beneath her jaw. She looks slightly upward and toward the left with a quiet, pensive expression and gently pursed lips. Add a small, vivid red lipstick-kiss mark on her cheek. Let strands of hair sweep across the right side of the frame and spill over her shoulder at the bottom. Use warm, bright light across her face and hair, with soft highlights, gently smoothed skin, subtle makeup, and a deep, nearly black background. Keep her clothing dark and unobtrusive. Aim for an intimate, softly filtered selfie aesthetic, close perspective, warm peach and brown tones, and high facial detail. No text, logos, or additional people. Ansel Adams style - Black-and-white landscapes and nature"
   },
-  {
-    "id": 331,
-    "title": "Husband and Wife Couple Portrait",
-    "image_url": "https://res.cloudinary.com/jtbmlx3n/image/upload/p_331.webp",
-    "prompt": "Keep the face exactly as in the uploaded photo. On the left, a young woman wearing a traditional red printed saree with yellow and green floral patterns, a dark blouse, purple bangles, and decorative hair clips sits closely beside the man, looking slightly to the side with a calm expression. On the right, the man sits in the same pose, wearing a white sleeveless vest (ganji) with slight wear and dark trousers, his hands resting naturally near his lap and by the woman's side. In the background on the right, a man in a light yellow polo shirt and cap stands partially visible near an old grilled window and plain plaster wall. Natural indoor dim ambient lighting, authentic raw skin texture, natural shadows, realistic candid camera color grading matching the reference scene, unedited look, no studio lighting. Ultra-realistic, natural skin texture, no watermark."
-  },
+ 
   {
     "id": 332,
     "title": "Royal Streetwear - Luxury Heritage Portrait",
